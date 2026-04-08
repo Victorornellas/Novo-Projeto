@@ -29,6 +29,12 @@
 body {
     background-color: #29292E;
     color: white; 
+
+    display: flex;
+    margin: 72px auto;
+
+    width: 1526px;
+    height: 3088px;
     
     
 }
@@ -92,31 +98,193 @@ padding-bottom: 56px;
     display: flex;
     margin: auto;
     
-    border: 1px solid red;
+  
+    background-color: var(--gray-500);
+    flex-direction: column;
+    
+    justify-content: center;
+   align-items: center;
+}
+
+#projects header {
+    display: flex;
+    text-align: center;
+    
+    flex-direction: column;
+
+    width: 1040px;
+    height: 61px;
+
     
 }
 
 #projects header {
-    
-    
-  
-    
+    gap: 10px;
 }
 
 #projects-img {
 
-width: 100%;
+width: 1040px;
+height: 584px;
 
 display: grid;
 grid-template-columns: repeat(3, 1fr);
 
 align-items: center;
-border: 1px solid green;
+
+margin-top: 58px;
+
+gap: 24px;
+
+}
+
+#projects-img div { 
+    background: var(--gray-400);
+    
+    width: 330px;
+    height: 280px;
+    text-align: center;
+    
+    border-radius: 12px;
+    
+}
+
+#projects-img img{
+    width: 306px;
+    height: 156px;
+
+    border-radius: 8px;
+}
+
+/*service */
+#services {
+
+    width: 1366px;
+    height: 480px;
+    
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    margin: 0 auto;
+
+    background: var(--gray-500);
+}
+
+#services span {
+    padding-top: 88px;
+    padding-bottom: 8px;
+}
+
+#services-icons {
+    
+    
+    display: flex;
+    margin: auto;
+    justify-content: center;
+
+    width: 888px;
+    height: 155px;
+}
+
+#services-icons div {
+    display: grid;
+    text-align: left;
+
+
+    padding: 20px;
+    margin: 0 12px;
+    width: 280px;
+    height: 155px;
+
+
+    border: 1px solid var(--gray-100);
+    border-radius: 12px;
+
+}
+
+/* Contact */
+
+#contact {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+
+    width: 1366px;
+    height: 787px;
+
+    background-image: url(assets/Background_Contacts.png);
+}
+
+#contact header {  
+    width: 420px;
+    height: 91px;
+
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    gap: 8px;
+
+    margin-top: 128px 2 120px 200px 120px
+}
+
+#social {
+    display: flex;
+    flex-direction: column;
+
+    width: 400px;
+    height: 320px;
+    
+    margin-top: 48px;
+}
+
+
+
+#social div {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+    padding: 20px;
+
+    width: 400px;
+    height: 68px;
+    margin-bottom: 16px;
+
+   background: var(--gray-400);
+   border-radius: 8px;
+}
+
+#social img {
+    width: 28px;
+    height: 28px;
+
+    display: flex;
+    margin: 0 auto;
+    text-align: left;
+    
+}
+
+#social p {
+    display: flex;
+    margin: auto;
+    text-align: left;
+   
+}
+
+#contact span {
+    color: var(--purple);
 }
 
 /* gerais */
 span {
-    color: var(--red)
+    color: var(--red);
+    font: var(--inconsolata-st);
+
+    
 }
 
 h1 {
@@ -125,7 +293,17 @@ h1 {
     padding-bottom: 20px;
 }
 
+h3 {
+    font: var(--asap-md);
+}
+
+h4 {
+    font: var(--asap-sm);
+}
+
 p {
     font: var(--mavenpro-sm);
-    color: var(--gray-300);
+    color: var(--gray-300); 
 }
+
+
