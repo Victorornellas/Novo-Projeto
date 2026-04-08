@@ -1,42 +1,11 @@
-#primeiro {
-    background-color: red;
-    width: 100px;
-    height: 100px;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-#secundo {
-    background-color: blue;
-    width: 120px;
-    height: 120px;
+body {
+    background-color: #29292E;
+    color: white;
 }
 
-#terceiro {
-    background-color: green;
-    width: 130px;
-    height: 130px;
-}
-
-#quarto {
-    background-color: yellow;
-    width: 140px;
-    height: 140px;
-}
-
-#quinto {
-    background-color: pink;
-    width: 150px;
-    height: 150px;
-}
-
-#sexto {
-    background-color: purple;
-    width: 160px;
-    height: 160px;
-}
-
-#layout {
-    display: flex;
-    gap: 10px 20px;
-    row-gap: 10px;
-    column-gap: 20px;
-}
