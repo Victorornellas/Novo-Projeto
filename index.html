@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400..900&display=swap" rel="stylesheet">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
@@ -9,12 +18,13 @@
 <body>
 <div id="container">
     <div id="header">
-        <div><img src="assets/avatar.png" alt="Imagem de perfil (Victor Hugo)"></div>
-        <div>
+        <div id="avatar"><img src="assets/avatar.png" alt="Imagem de perfil (Victor Hugo)"></div>
+        <div id="header-box">
             <h2>Hello World! Meu nome é <span>Victor Hugo</span> e sou</h2>
             <h1>Desenvolvedora Fullstack</h1>
             <p>Transformo necessidades em aplicações reais, evolventes e funcionais. Desenvolvo sistemas através da minha paixão pela tecnologia, contribuindo com soluções inovadoras e eficazes para desafios complexos.</p>
-            <div>
+        </div>
+            <div id="header-icons">
                 <img src="assets/GitHub.svg" alt="Icone de GitHub">
                 <img src="assets/HTML.svg" alt="Icone de HTML">
                 <img src="assets/CSS.svg" alt="Icone de CSS">
@@ -25,14 +35,14 @@
             <div>
                 <img src="assets/arrom-down.svg" alt="Icone de seta para baixo">
             </div>
-        </div>
     </div>
     <div id="projects">
         <header>
             <span>Meu trabalho</span>
             <h3>Veja os projetos em destaque</h3>
         </header>
-        <div>
+        <div id="projects-img">
+        <div >
             <img src="assets/projeto-1.png" alt="Imagem do projeto Travelgram">
             <h4>Travelgram</h4>
             <p>Rede social onde as pessoas mostram os registros de suas viagens pelo mundo</p>
@@ -61,6 +71,7 @@
             <img src="assets/projeto-6.png" alt="Imagem do projeto Página de turismo">
             <h4>Página de turismo</h4>
             <p>Página com as principais informações para quem quer viajar para Busan</p>
+        </div>
         </div>
     </div>
     <div class="services">

@@ -4,8 +4,128 @@
     box-sizing: border-box;
 }
 
-body {
-    background-color: #29292E;
-    color: white;
+:root{
+    --asap-lg: bold 56px/1.2 "Asap", sans-serif; 
+    --asap-md: bold 24px/1.2 "Asap", sans-serif;
+    --asap-sm: bold 16px/1.2 "Asap", sans-serif;
+    --inconsolata-st: normal 20px/1.2  "Inconsolata", monospace;
+    --mavenpro-md: normal 16px/1.2 "Maven Pro", sans-serif;
+    --mavenpro-sm: normal 14px/1.2 "Maven Pro", sans-serif;
+
+    --red: #E3646E;
+    --purple: #BB72E9;
+    --blue: #3996DB;
+    --green: #82BC4F;
+    --yellow: #EABD5F;
+
+    --gray-100: #E2E4E9;
+    --gray-200: #C0C4CE;
+    --gray-300: #878EA1;
+    --gray-400: #292C34;
+    --gray-500: #16181D;
+    --gray-600: #0D0E11;
 }
 
+body {
+    background-color: #29292E;
+    color: white; 
+    
+    
+}
+
+#containr {
+    width: 1366px;
+    height: 750px;
+    margin: 0 auto;
+}
+/* Header */
+#header {
+ 
+ background-image: url(assets/Background_Intro.png);
+
+ width: 1366px;
+ height: 750px;
+ margin: auto;
+ 
+
+ display: flex;
+ align-items: center;
+ flex-direction: column;
+ text-align: center;
+
+ 
+}
+
+#header-box{
+    width: 680px;
+    height: 159px;
+    margin-bottom: 80px;
+   
+    
+}
+
+#header div h2 {
+    font: var(--inconsolata-st);
+}
+
+#header-icons{
+    display:flex;
+    justify-content: space-evenly;
+    width: 754px;
+    height: 40px;
+    
+    
+    margin-bottom: 94px;
+}
+
+
+#avatar img{
+padding-bottom: 56px;
+
+}
+
+/* Project */
+#projects {
+    width: 1366px;
+    height: 917px;
+
+    display: flex;
+    margin: auto;
+    
+    border: 1px solid red;
+    
+}
+
+#projects header {
+    
+    
+  
+    
+}
+
+#projects-img {
+
+width: 100%;
+
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+
+align-items: center;
+border: 1px solid green;
+}
+
+/* gerais */
+span {
+    color: var(--red)
+}
+
+h1 {
+    font: var(--asap-lg);
+    padding-top: 8px;
+    padding-bottom: 20px;
+}
+
+p {
+    font: var(--mavenpro-sm);
+    color: var(--gray-300);
+}
