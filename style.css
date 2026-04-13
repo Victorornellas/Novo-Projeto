@@ -134,15 +134,16 @@ gap: 24px;
 
 }
 
-#projects-img div { 
+#projects-img div {
     background: var(--gray-400);
-    
     width: 330px;
     height: 280px;
-    text-align: center;
-    
+    text-align: left;      
     border-radius: 12px;
-    
+    padding: 12px;         
+    display: flex;         
+    flex-direction: column; 
+    gap: 6px;             
 }
 
 #projects-img img{
@@ -252,20 +253,20 @@ gap: 24px;
    position: relative;
 }
 
+#social div img:last-child {
+    margin-left: auto;   /* ← adicionar isso */
+}
+
+
 #social img {
     width: 28px;
     height: 28px;
-
-    display: flex;
-    margin: 0 auto;
-    text-align: left;
     
 }
 
 #social p {
-    display: flex;
-    text-align: right;
    
+    flex: 1;   
 }
 
 #contact span {
