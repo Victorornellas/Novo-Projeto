@@ -46,20 +46,16 @@ body {
 }
 /* Header */
 #header {
- 
- background-image: url(assets/Background_Intro.png);
-
- width: 1366px;
- height: 750px;
- margin: auto;
- 
-
- display: flex;
- align-items: center;
- flex-direction: column;
- text-align: center;
-
- 
+    background-image: url(assets/Background_Intro.png);
+    background-size: cover;        
+    background-position: center;   
+    width: 1366px;
+    height: 750px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
 }
 
 #header-box{
@@ -205,28 +201,25 @@ gap: 24px;
 /* Contact */
 
 #contact {
-    
     display: flex;
     flex-direction: column;
     align-items: center;
     margin: 0 auto;
-
     width: 1366px;
     height: 787px;
-
     background-image: url(assets/Background_Contacts.png);
+    background-size: cover;        
+    background-position: center;  
 }
 
-#contact header {  
+#contact header {
     width: 420px;
     height: 91px;
-
     display: flex;
     text-align: center;
     flex-direction: column;
     gap: 8px;
-
-    margin-top: 128px 2 120px 200px 120px
+    margin-top: 128px;   
 }
 
 #social {
@@ -243,9 +236,8 @@ gap: 24px;
 
 #social div {
     display: flex;
-    flex-direction: row;
-    justify-content: center;
     align-items: center;
+    
 
     gap: 12px;
     padding: 20px;
@@ -256,6 +248,8 @@ gap: 24px;
 
    background: var(--gray-400);
    border-radius: 8px;
+
+   position: relative;
 }
 
 #social img {
@@ -270,14 +264,28 @@ gap: 24px;
 
 #social p {
     display: flex;
-    margin: auto;
-    text-align: left;
+    text-align: right;
    
 }
 
 #contact span {
     color: var(--purple);
+
 }
+
+#blue-arrow {
+    
+
+
+    display: flex;
+    position: absolute;
+    z-index: 1;
+    transform: translateX(50%);
+    
+}
+
+
+
 
 /* gerais */
 span {
@@ -307,3 +315,26 @@ p {
 }
 
 
+
+/* SocialButton */
+
+/* Auto layout 
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 20px;
+gap: 12px;
+
+width: 400px;
+height: 68px;
+
+/* Base/gray-400
+background: #292C34;
+border-radius: 8px;
+
+/* Inside auto layout 
+flex: none;
+order: 0;
+flex-grow: 0;
+*/
